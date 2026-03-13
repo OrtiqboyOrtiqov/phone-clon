@@ -1,0 +1,801 @@
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.big .phone3 {
+    background-color: rgb(255, 255, 86);
+    background-size: 18vw;
+    margin-top: 70px;
+    width: 275px;
+    height: 597px;
+    border-radius: 40px;
+    border: 10px solid black;
+}
+
+.big .phone2 .camera h3 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+.big .phone3 .camera h2 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+
+.big .phone2 {
+    background-repeat: no-repeat;
+    background-size: 18vw;
+    margin-top: 70px;
+    width: 275px;
+    height: 597px;
+    border-radius: 40px;
+    border: 10px solid black;
+}
+
+.big .phone2 .camera h2 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+.big .phone1 {
+    background-color: rgb(199, 199, 199);
+    background-repeat: no-repeat;
+    background-size: 18vw;
+    margin-top: 70px;
+    width: 275px;
+    height: 597px;
+    border-radius: 40px;
+    border: 10px solid black;
+}
+
+.big .phone1 .camera h2 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+.big {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.big .phone {
+    background-image: url('rasmlari/telefon.jpg');
+    background-repeat: no-repeat;
+    background-size: 18vw;
+    margin-top: 70px;
+    width: 275px;
+    height: 597px;
+    border-radius: 40px;
+    border: 10px solid black;
+}
+
+.big .phone .camera h2 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+.big .phone .time h1 {
+    text-align: center;
+    font-size: 60px;
+    padding-top: 5px;
+}
+
+.big .phone .time .in {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.big .phone .block .lock img {
+    width: 50px;
+    height: 50px;
+
+}
+
+.big .phone .block .lock {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    width: 280px;
+    height: 400px;
+}
+
+.big .phone .block p {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.bottom {
+    margin-top: 190px;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+}
+
+.head .timer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.head .timer .one a h1 {
+    font-size: 60px;
+    color: #000;
+}
+
+.head .timer .weither a img {
+    width: 50px;
+    height: 50px;
+}
+
+.head .timer .weither h2 {
+    font-size: 30px;
+    margin-left: 5px;
+}
+
+.leg .apps .table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.leg .apps .table a img {
+    width: 50px;
+    height: 50px;
+}
+
+.foot .table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.foot .table a img {
+    width: 50px;
+    height: 50px;
+}
+
+.exit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exit a h1 {
+    color: #000;
+}
+
+.next {
+    width: 150px;
+    height: 50px;
+    border: 3px solid #000;
+    border-radius: 40px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.next a {
+    font-size: 40px;
+    color: #000;
+}
+
+.top .table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.top .table a img {
+    width: 50px;
+    height: 50px;
+}
+
+.foot1 .table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 340px;
+}
+
+.foot1 .table a img {
+    width: 50px;
+    height: 50px;
+}
+
+.next1 {
+    width: 150px;
+    height: 50px;
+    border: 3px solid #000;
+    border-radius: 40px;
+    margin-right: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.next1 a {
+    font-size: 40px;
+    color: #000;
+}
+
+.all .photo img {
+    width: 104px;
+    height: 150px;
+    margin-top: 2px;
+}
+
+.big .phonee {
+    background-repeat: no-repeat;
+    background-size: 18vw;
+    margin-top: 70px;
+    width: 275px;
+    height: 597px;
+    border-radius: 40px;
+    border: 10px solid black;
+}
+
+.big .phonee .camera h2 {
+    font-size: 100px;
+    margin-top: -60px;
+    text-align: center;
+}
+
+.big .phonee .time h1 {
+    text-align: center;
+    font-size: 60px;
+    padding-top: 5px;
+}
+
+.big .phonee .time .in {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.big .phonee .block .lock img {
+    width: 50px;
+    height: 50px;
+
+}
+
+.big .phonee .block .lock {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    width: 280px;
+    height: 400px;
+}
+
+.big .phonee .block p {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.all .bolimla .rasmla {
+    width: 100px;
+    height: 30px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+}
+
+.all .bolimla {
+    display: flex;
+    gap: 1px;
+}
+
+.all .bolimla a .albomla {
+    width: 100px;
+    height: 30px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+}
+
+.all .bolimla a .rasmla:hover {
+    background-color: darkgray;
+}
+
+.all .bolimla a .albomla:hover {
+    background-color: darkgray;
+}
+
+.all .bolimla a .rasmla h3 {
+    color: #000;
+}
+
+.all .bolimla a .albomla h3 {
+    color: #000;
+}
+
+a .albom {
+    height: 40px;
+    border: 3px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-top: 1px;
+}
+
+a .albom h2 {
+    color: #000;
+}
+
+.ekran .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    margin-top: -30px;
+    height: 40px;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+}
+
+.ekran {
+    background-color: #ffff;
+    height: 550px;
+}
+
+.ekran .top a img {
+    width: 20px;
+    height: 20px;
+}
+
+.ekran .histories {
+    height: 60px;
+    background-color: rgb(213, 213, 213);
+    border-bottom: 2px solid black;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.ekran .histories a .profil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(0, 145, 255);
+    border-radius: 50%;
+    border: 2px solid #000000;
+    margin-left: 10px;
+}
+
+.ekran .histories a .profil h2 {
+    color: #ffff;
+}
+
+.kontakt {
+    border-top: 2px solid #000;
+    border-bottom: 2px solid #000;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    height: 50px;
+    background-color: #ffff;
+}
+
+.kontakt .all .profil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(0, 145, 255);
+    border-radius: 50%;
+    border: 2px solid #000000;
+    margin-left: 10px;
+}
+
+.kontakt .menu img {
+    width: 30px;
+    height: 30px;
+}
+
+.kontakt .all .profil h2 {
+    color: white;
+}
+
+.kontakt .all .name h3 {
+    color: rgb(0, 0, 0);
+}
+
+.kontakt .all {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ekran1 {
+    background-color: #ffff;
+    height: 540px;
+    margin-top: -28px;
+}
+
+.ekran1 .top {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding-top: 5px;
+    border-top: 2px solid black;
+    padding-bottom: 5px;
+    border-bottom: 2px solid black;
+}
+
+.ekran1 .top .all .profil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    background-color: rgb(0, 145, 255);
+    border-radius: 50%;
+    border: 2px solid #000000;
+    margin-left: 10px;
+}
+
+.ekran1 .top .all {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ekran1 .top .menu img {
+    height: 30px;
+    width: 30px;
+    margin-top: 10px;
+}
+
+.ekran1 .messenge {
+    background-color: rgb(213, 213, 213);
+    height: 485px;
+}
+
+.ekran1 .messenge .margin .text {
+    width: 200px;
+    height: 150px;
+    background-color: #ffff;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+.ekran1 .messenge .margin .text .in {
+    width: 170px;
+    height: 110px;
+}
+
+.ekran1 .messenge .margin {
+    padding-top: 190px;
+}
+
+.ekran1 .messenge .margin .text1 {
+    width: 160px;
+    height: 80px;
+    background-color: #ffff;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.ekran1 .messenge .margin .text1 .in {
+    width: 140px;
+    height: 60px;
+}
+
+.ekran1 .messenge .klaviatura {
+    margin-top: 10px;
+}
+
+.ekran1 .messenge .klaviatura input {
+    height: 40px;
+    border-radius: 40px;
+    width: 270px;
+}
+
+.nowife {
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 90px;
+}
+
+.nowife img {
+    width: 80px;
+    height: 80px;
+}
+
+.noconnect {
+    width: 250px;
+    height: 150px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 13px;
+    margin-top: 20px;
+}
+
+.noconnect .in h3 {
+    text-align: center;
+}
+
+.describtion .in h2 {
+    text-align: center;
+}
+
+.describtion {
+    width: 150px;
+    height: 200px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+
+.describtion .a {
+    width: 130px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.describtion .a a {
+    color: #000;
+}
+
+.dig .top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    margin-top: -20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(155, 155, 155);
+}
+
+.dig .top h2 {
+    color: rgb(0, 170, 0);
+}
+
+.dig .top .imeages {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dig .top .imeages img {
+    width: 20px;
+    height: 20px;
+}
+
+.dig a .kontakt1 {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgb(155, 155, 155);
+    height: 58px;
+}
+
+.dig a .kontakt1 .none {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dig a .kontakt1 .none .profil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid #000000;
+    margin-left: 10px;
+}
+
+.dig a .kontakt1 .none .profil h1 {
+    color: #000;
+}
+
+.dig a .kontakt1 .none .name h2 {
+    color: #000;
+}
+
+.dig a .kontakt1 .none .name p {
+    color: #444444;
+}
+
+.dig a .kontakt1 .time h3 {
+    color: #000;
+}
+
+.exit3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 305px;
+}
+
+.exit3 a h1 {
+    color: #000;
+}
+
+.files {
+    height: 500px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.files .file {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgb(80, 80, 80);
+    height: 40px;
+    gap: 10px;
+}
+
+.files .file h2 {
+    color: #000;
+    font-size: 20px;
+}
+
+.files .file img {
+    width: 25px;
+    height: 25px;
+    margin-left: 20px;
+}
+
+.one .in a .about {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    height: 60px;
+    margin-left: 10px;
+    border-bottom: 2px solid #000;
+    width: 250px;
+}
+
+.one .in a .about .left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.one .in a .about .left img {
+    width: 30px;
+    height: 30px;
+}
+
+.one .in a .about .left h3 {
+    color: #000;
+}
+
+.one .in input {
+    width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+.one .in h2 {
+    margin-left: 10px;
+}
+
+.a11 {
+    height: 520px;
+    border-bottom: 2px solid #000;
+    border-top: 2px solid #000;
+    margin-top: -10px;
+}
+
+.a11 a .bosh {
+    height: 230px;
+    border-bottom: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.a11 a .bosh h3 {
+    font-size: 25px;
+}
+
+.a11 .yaramidi {
+    height: 50px;
+    border-bottom: 2px solid #000;
+}
+
+.a11 .yaramidi:hover{
+    background-color: #c1c1c1;
+}
+
+.a11 .klaviatura{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 1px;
+}
+
+.a11 .klaviatura .number{
+    width: 32%;
+    height: 56px;
+    border: 2px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.a11 .klaviatura .number:hover{
+background-color: #c1c1c1;
+}
+
+.a11 .klaviatura .number:hover h1{
+    color: blue;
+}
+
+.exit4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -10px;
+}
+
+.exit4 a h1 {
+    color: #000;
+}
